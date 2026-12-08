@@ -150,7 +150,7 @@ export default function Home() {
               </div>
 
               <h2 className="font-bold text-navy text-4xl">
-                <CountUp enableScrollSpy={true} end={2392} />+
+                <CountUp enableScrollSpy={true} end={3242} />+
               </h2>
               <p className="font-medium">Kg Makanan Diselamatkan</p>
               <div className="bg-slate-400 h-0.5 w-10 m-auto"></div>
@@ -165,7 +165,7 @@ export default function Home() {
                 <ForkKnife className="fill-navy text-navy" />
               </div>
               <h2 className="font-bold text-navy text-4xl">
-                <CountUp enableScrollSpy={true} end={12072} />+
+                <CountUp enableScrollSpy={true} end={15681} />+
               </h2>
               <p className="font-medium">Porsi Dibagikan</p>
               <div className="bg-slate-400 h-0.5 w-10 m-auto"></div>
